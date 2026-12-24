@@ -1,37 +1,38 @@
 # SWI Build Health and Repair Kit
 
-Version: 0.1.0
+Version: 0.2.0
 
-## Purpose
+## Operating model
 
-A continuous, local, pre-admission build inspection and repair-proposal
-toolkit. It is deliberately separated from target application execution.
+COLLECT -> NORMALISE -> GROUP -> RECALL_COMMONSENSE ->
+CHECK_REQUIREMENTS -> SANDBOX_VERIFY -> REPORT -> JOE_AUTHORIZATION
 
 ## Capabilities
 
-- Read-only project inventory.
-- SHA-256 file inventory.
-- Python AST syntax inspection without importing or executing target code.
-- JSON syntax inspection.
-- Static indicators for potential execution paths.
-- Legacy status detection.
-- Local sandbox copies of files with findings.
-- Proposed diffs for the known legacy status.
-- JSON and Markdown inspection reports.
-- Continuous monitoring at a configurable interval.
+- Snapshot-based source collection and SHA-256 inventory.
+- Python AST and JSON syntax inspection without target execution.
+- Finding grouping by type and root-cause hypothesis.
+- Commonsense lesson correlation.
+- Requirements-based batch checks.
+- Sandbox snapshot copies with hash verification.
+- Coordinated repair-batch integrity tests.
+- JSON and Markdown evidence reports.
+- Continuous inspection with report caps and no automatic deletion.
 
-## Prohibited capabilities
+## Authority boundary
 
-- No target application execution.
-- No target test-suite execution.
-- No original-project modifications.
-- No automatic repair application.
-- No admission decisions.
-- No deployment or production authorization.
+- Target applications are never executed.
+- Target test suites are never executed.
+- Target source is never modified.
+- Repairs are never automatically applied.
+- Commonsense cannot authorize actions.
+- Protected source changes require explicit JOE authorization.
+- Admission and deployment are not performed.
+- PRODUCTION_AUTHORIZED remains NO.
 
-## Important
+## Interpretation
 
-A static inspection is not a complete security audit. A clean report
-does not prove that a build is secure, correct, or production-ready.
-
-All repair proposals remain proposals until independently reviewed.
+A root-cause hypothesis is not a proven diagnosis.
+A Commonsense match is not proof.
+A sandbox integrity test is not a target build test.
+A passing BHRK test suite is not production authorization.

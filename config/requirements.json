@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "requirements": [
+    {
+      "id": "REQ-EVIDENCE",
+      "description": "Every finding must retain source path, source hash and evidence."
+    },
+    {
+      "id": "REQ-GROUPING",
+      "description": "Related findings must be grouped by root-cause hypothesis."
+    },
+    {
+      "id": "REQ-COMMONSENSE",
+      "description": "Relevant lessons must be correlated without treating them as proof."
+    },
+    {
+      "id": "REQ-POLICY",
+      "description": "Every repair batch must be evaluated against policy."
+    },
+    {
+      "id": "REQ-SANDBOX",
+      "description": "Sandbox copies must match the inspected source snapshot."
+    },
+    {
+      "id": "REQ-BATCH-TEST",
+      "description": "Each repair batch must pass structural and evidence checks."
+    },
+    {
+      "id": "REQ-NO-TARGET-EXECUTION",
+      "description": "Target application and target test execution are prohibited."
+    },
+    {
+      "id": "REQ-NO-AUTO-REPAIR",
+      "description": "Protected source modifications require explicit JOE authorization."
+    }
+  ]
+}

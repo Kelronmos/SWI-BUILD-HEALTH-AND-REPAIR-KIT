@@ -1,10 +1,13 @@
 {
   "kit": "SWI-BUILD-HEALTH-AND-REPAIR-KIT",
-  "version": "0.1.0",
-  "mode": "PRE_ADMISSION_DIAGNOSTIC_ONLY",
+  "version": "0.2.0",
+  "mode": "COLLECT_GROUP_INVESTIGATE_SANDBOX",
   "collection_analysis_allocation_percent": 75,
   "sandbox_reporting_allocation_percent": 25,
   "continuous_interval_seconds": 300,
+  "max_reports": 100,
+  "max_files": 10000,
+  "max_total_bytes": 268435456,
   "max_file_bytes": 2097152,
   "allowed_extensions": [
     ".py", ".json", ".toml", ".yaml", ".yml",
@@ -23,5 +26,8 @@
   "never_apply_repairs": true,
   "never_admit": true,
   "never_deploy": true,
-  "production_authorized": "NO"
+  "production_authorized": "NO",
+  "commonsense_can_authorize": false,
+  "require_joe_authorization_for_protected_changes": true,
+  "delete_old_reports_automatically": false
 }

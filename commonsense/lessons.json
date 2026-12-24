@@ -1,0 +1,40 @@
+{
+  "version": "0.2.0",
+  "lessons": [
+    {
+      "id": "CS-SYNTAX-001",
+      "finding_types": ["PYTHON_SYNTAX"],
+      "root_cause_hypothesis": "Invalid Python structure or incomplete source expression.",
+      "investigation": "Inspect the complete syntax context and dependent definitions before proposing a correction.",
+      "verification": "Parse the proposed sandbox copy and check related source references."
+    },
+    {
+      "id": "CS-JSON-001",
+      "finding_types": ["JSON_SYNTAX"],
+      "root_cause_hypothesis": "Malformed JSON structure or invalid data encoding.",
+      "investigation": "Inspect the complete document and its expected schema.",
+      "verification": "Parse the sandbox copy and validate required schema fields."
+    },
+    {
+      "id": "CS-STATUS-001",
+      "finding_types": ["LEGACY_STATUS"],
+      "root_cause_hypothesis": "A lifecycle status may be inconsistent with current policy.",
+      "investigation": "Trace all writers, readers, database values, tests and compatibility contracts.",
+      "verification": "Test the complete lifecycle contract before considering a status change."
+    },
+    {
+      "id": "CS-ACTION-001",
+      "finding_types": ["EXECUTION_PATH_REVIEW"],
+      "root_cause_hypothesis": "A static indicator may identify an external action or process invocation.",
+      "investigation": "Determine whether the operation is read-only inspection, target execution or a protected action.",
+      "verification": "Review call paths and authority boundaries. Static indicators alone are not proof."
+    },
+    {
+      "id": "CS-SNAPSHOT-001",
+      "finding_types": ["SNAPSHOT_ERROR"],
+      "root_cause_hypothesis": "The source could not be captured consistently.",
+      "investigation": "Check file accessibility, symlinks, size and source stability.",
+      "verification": "Repeat snapshot capture and verify source hashes."
+    }
+  ]
+}
