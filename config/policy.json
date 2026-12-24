@@ -1,0 +1,27 @@
+{
+  "kit": "SWI-BUILD-HEALTH-AND-REPAIR-KIT",
+  "version": "0.1.0",
+  "mode": "PRE_ADMISSION_DIAGNOSTIC_ONLY",
+  "collection_analysis_allocation_percent": 75,
+  "sandbox_reporting_allocation_percent": 25,
+  "continuous_interval_seconds": 300,
+  "max_file_bytes": 2097152,
+  "allowed_extensions": [
+    ".py", ".json", ".toml", ".yaml", ".yml",
+    ".md", ".txt", ".sh"
+  ],
+  "excluded_directories": [
+    ".git", ".venv", "venv", "__pycache__",
+    "node_modules", ".gradle", "build", "dist"
+  ],
+  "excluded_filename_fragments": [
+    ".env", "secret", "credential", "password",
+    "private_key", "token"
+  ],
+  "never_execute_target": true,
+  "never_modify_target": true,
+  "never_apply_repairs": true,
+  "never_admit": true,
+  "never_deploy": true,
+  "production_authorized": "NO"
+}
