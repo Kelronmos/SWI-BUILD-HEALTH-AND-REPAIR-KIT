@@ -1,0 +1,10 @@
+test_assumption_marker_is_recorded_not_proven (test_sdr.SDRTests.test_assumption_marker_is_recorded_not_proven) ... ok
+test_before_after_detects_changed_and_added_files (test_sdr.SDRTests.test_before_after_detects_changed_and_added_files) ... ok
+test_no_findings_does_not_grant_authority (test_sdr.SDRTests.test_no_findings_does_not_grant_authority) ... ok
+test_protected_change_raises_inertia_and_is_flagged (test_sdr.SDRTests.test_protected_change_raises_inertia_and_is_flagged) ... ok
+test_reference_registry_requires_provenance_metadata (test_sdr.SDRTests.test_reference_registry_requires_provenance_metadata) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.042s
+
+OK

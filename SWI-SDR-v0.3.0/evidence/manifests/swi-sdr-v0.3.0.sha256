@@ -1,0 +1,6 @@
+b56b1d183f9e1ae6c805a4c61826255034050e7dc649f43c832162ea6e54af9c  ./README.md
+5bb4b4f7ab2e198e56734042d8a9ba38f0da534729b57856a3b9698771a939da  ./config/invariants.json
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./engine/__init__.py
+44eaf9203c9ba669a5bb2a52c1d424821ca70fea3d94ab6934d2beb3fe58dcc0  ./engine/swi_sdr.py
+a9bc7b2a27fc6314d7c5b3625ac331680ee558a5cb77856ecb2fbf7b9671da80  ./governance/references.json
+e5b2f3defcb94bcca9f74bd7000d2d9532a9069b55fd2969e3967df8a9ae598d  ./tests/test_sdr.py
